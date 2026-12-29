@@ -1,6 +1,6 @@
 # Homebrew Mania Lite — Nintendo 3DS
 
-A native, offline four-panel rhythm game developed by **Ryonsagain**, with AI assistance. Inspired by the StepMania, ITGmania and Simply Love communities.
+A native, offline four-panel rhythm game developed by **Ryonsagain**, with AI assistance. Inspired by [StepMania](https://github.com/stepmania/stepmania), [ITGmania](https://github.com/itgmania/itgmania) and [Simply Love](https://github.com/Simply-Love/Simply-Love-SM5).
 
 ## Download and install
 
@@ -92,7 +92,9 @@ For big-screen gameplay and dance-pad play, check out the PlayStation editions o
 
 - Ryonsagain — Homebrew Mania
 - Luna Arrows / Starburst — creative design with ChatGPT (OpenAI)
-- StepMania, ITGmania and Simply Love communities
+- [StepMania](https://github.com/stepmania/stepmania) — foundational four-panel rhythm game, chart formats and gameplay conventions. [Website](https://www.stepmania.com/).
+- [ITGmania](https://github.com/itgmania/itgmania) — gameplay, timing and evaluation reference. [Website](https://www.itgmania.com/).
+- [Simply Love](https://github.com/Simply-Love/Simply-Love-SM5) — theme, interface and visual design reference.
 - devkitPro, libctru, Citro2D and Citro3D
 
 Independent homebrew project. Not affiliated with Nintendo or the projects that inspired it.
