@@ -9,7 +9,13 @@ Get the latest release from [GitHub Releases](https://github.com/ryonsagain/Home
 - **CIA:** Copy the CIA to your SD card, install with FBI, and launch from the HOME Menu on a homebrew-enabled system.
 - **3DSX:** Extract the ZIP directly to the root of your SD card. Launch Homebrew Mania Lite from the Homebrew Launcher. Keep its .3dsx and .smdh together.
 
-Both formats contain the same stereoscopic gameplay. On systems with a 3D slider, raise it during gameplay to bring the arrows forward against the banner. The game also runs in 2D with the slider off or on 2DS hardware. New Nintendo 3DS gameplay was tested during development; original 3DS/2DS compatibility is intended, but not yet hardware-verified.
+Both formats contain the same gameplay and optional 800px mode. On systems with a 3D slider, leave 800px mode Off and raise the slider during gameplay to bring the arrows forward against the banner. The game also runs in standard 2D with the slider off or on 2DS hardware. Original 3DS/2DS compatibility is intended; hardware performance may differ by model.
+
+### New in v1.1
+
+- **Options → Visual Options → 800px Mode:** native 800 × 240 top-screen rendering in 2D on supported models, including New 2DS XL. This setting is saved and is unavailable on the original 2DS. Turn it Off to restore the normal display and stereoscopic 3D support.
+- Holds dim during release grace and return to full brightness when repressed. Dropped holds and holds completed within grace retain their scrolling tail animation through the receptor.
+- Hold and roll tail caps finish smoothly in normal and reverse scroll. Judgment windows, grace periods, and scoring are unchanged.
 
 ## Adding songs
 
@@ -74,7 +80,7 @@ If a song does not appear, confirm that it is extracted into the correct folder,
 ## Features
 
 - Four-panel ITG+ gameplay across both screens.
-- Stereoscopic top-screen arrows and receptors.
+- Stereoscopic top-screen arrows and receptors; optional 800px 2D mode.
 - Adjustable scroll speed, screen gap, timing offset, modifiers and noteskins.
 - Holds, rolls, mines and local personal records.
 - Evaluation with judgment breakdowns, timing distribution and life graphs.
@@ -98,4 +104,3 @@ For big-screen gameplay and dance-pad play, check out the PlayStation editions o
 - devkitPro, libctru, Citro2D and Citro3D
 
 Independent homebrew project. Not affiliated with Nintendo or the projects that inspired it.
-
