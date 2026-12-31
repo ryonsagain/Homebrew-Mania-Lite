@@ -1,10 +1,26 @@
-# Homebrew Mania Lite — Nintendo 3DS
+# Homebrew Mania Lite — Nintendo 3DS & DSi
 
 A native, offline four-panel rhythm game developed by **Ryonsagain**, with AI assistance. Inspired by [StepMania](https://github.com/stepmania/stepmania), [ITGmania](https://github.com/itgmania/itgmania) and [Simply Love](https://github.com/Simply-Love/Simply-Love-SM5).
 
-## Download and install
+## Choose your console
 
-Get the latest release from [GitHub Releases](https://github.com/ryonsagain/Homebrew-Mania-Lite/releases).
+- **Nintendo 3DS / 2DS:** [Homebrew Mania Lite v1.1](https://github.com/ryonsagain/Homebrew-Mania-Lite/releases/tag/v1.1) — CIA or 3DSX.
+- **Nintendo DSi:** [Homebrew Mania Lite DSi v1.0](https://github.com/ryonsagain/Homebrew-Mania-Lite/releases/tag/dsi-v1.0) — NDS and required SD card assets.
+
+These are separate native builds. Choose the release for your system.
+
+## Nintendo DSi — download and install
+
+1. Download the SD ZIP from the [DSi v1.0 release](https://github.com/ryonsagain/Homebrew-Mania-Lite/releases/tag/dsi-v1.0).
+2. Extract the **entire ZIP** to the root of your DSi SD card. Keep the included `StepMania` folder; copying only the NDS omits required assets. Merge with any existing StepMania folder rather than deleting it.
+3. Launch the NDS in **DSi mode** through your compatible homebrew launcher.
+4. Add your own or authorized song packs to `StepMania/Songs/`.
+
+The DSi edition supports SM/SSC dance-single charts, native Ogg Vorbis, MP3 and PCM WAV playback, dual-screen gameplay, 16 noteskins and local records. No external audio converter is required for supported files. Make sure the chart's `#MUSIC` tag matches its audio filename. Fresh settings use a +170 ms global offset and an 80 px screen gap; existing settings are preserved.
+
+## Nintendo 3DS / 2DS — download and install
+
+Get the [3DS v1.1 release](https://github.com/ryonsagain/Homebrew-Mania-Lite/releases/tag/v1.1). The following installation, content and control instructions describe the 3DS edition.
 
 - **CIA:** Copy the CIA to your SD card, install with FBI, and launch from the HOME Menu on a homebrew-enabled system.
 - **3DSX:** Extract the ZIP directly to the root of your SD card. Launch Homebrew Mania Lite from the Homebrew Launcher. Keep its .3dsx and .smdh together.
@@ -88,9 +104,9 @@ If a song does not appear, confirm that it is extracted into the correct folder,
 
 ## Other Homebrew Mania editions
 
-- [PlayStation 3](https://github.com/ryonsagain/Homebrew-Mania-PS3)
-- [PlayStation 4](https://github.com/ryonsagain/Homebrew-Mania)
-- [PlayStation 5](https://github.com/ryonsagain/Homebrew-Mania-PS5)
+- [Homebrew Mania for PS3](https://github.com/ryonsagain/Homebrew-Mania-PS3) — [Releases](https://github.com/ryonsagain/Homebrew-Mania-PS3/releases)
+- [Homebrew Mania for PS4](https://github.com/ryonsagain/Homebrew-Mania) — [Releases](https://github.com/ryonsagain/Homebrew-Mania/releases)
+- [Homebrew Mania for PS5](https://github.com/ryonsagain/Homebrew-Mania-PS5) — [Releases](https://github.com/ryonsagain/Homebrew-Mania-PS5/releases)
 
 For big-screen gameplay and dance-pad play, check out the PlayStation editions on compatible homebrew-enabled consoles.
 
